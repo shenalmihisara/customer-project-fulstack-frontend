@@ -1,1 +1,30 @@
-<p>add-customer works!</p>
+<h2 style="margin-top: 2%; margin-left: 50%; margin-bottom: 3%;">Add Customer</h2>
+
+<div class="bg-neutral-primary-soft shadow-xs rounded-base border border-default" style="background-color: darkgray; margin-left: 35%; margin-right: 20%; padding: 3%; margin-bottom: 5%;">
+    <form class="max-w-md mx-auto">
+        <div class="relative z-0 w-full mb-5 group">
+            <input type="text" name="floating_email" 
+                class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:shadow-[0_4px_0_var(--color-brand-medium)] peer"
+                placeholder=" " required [(ngModel)]="customer.name" />
+            <label for="floating_email"
+                class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Full
+                Name</label>
+        </div>
+        <div class="relative z-0 w-full mb-5 group">
+            <input type="text" name="floating_age" id="floating_age"
+                class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:shadow-[0_4px_0_var(--color-brand-medium)] peer"
+                placeholder=" " required [(ngModel)]="customer.age" />
+            <label for="floating_age"
+                class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Age</label>
+        </div>
+        <div class="relative z-0 w-full mb-5 group">
+            <input type="text_box" name="repeat_Address" id="floating_Address"
+                class="block py-2.5 px-0 w-full text-sm text-heading bg-transparent border-0 border-b-2 border-default-medium appearance-none focus:outline-none focus:ring-0 focus:shadow-[0_4px_0_var(--color-brand-medium)] peer"
+                placeholder=" " required [(ngModel)]="customer.address" />
+            <label for="floating_repeat_password"
+                class="absolute text-sm text-body duration-300 transform -translate-y-6 scale-75 top-3 -z-10 origin-[0] peer-focus:start-0 peer-focus:text-fg-brand peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-6 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto">Address</label>
+        </div>
+        <button type="submit"
+            class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none" (click)="submitCustomer()">Submit</button>
+    </form>
+</div>

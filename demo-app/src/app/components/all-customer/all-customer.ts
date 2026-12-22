@@ -12,12 +12,10 @@ export class AllCustomer implements OnInit {
 
   customerList:any = [];
 
-  constructor(private http:HttpClient){
-    this.loadCustomer();
-    
+  constructor(private http:HttpClient){  
   }
-
   ngOnInit(): void {
+    this.loadCustomer();
   }
 
   loadCustomer() {

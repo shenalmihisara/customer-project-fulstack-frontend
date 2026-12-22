@@ -1,12 +1,11 @@
 
-<h2 style="margin-left: 50%; margin-bottom: 2%; margin-top: 1%;">All customers</h2>
 
-<div class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default" style="margin-left: 20%; margin-right: 3%;">
+<div class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default" style="margin-left: 22%; margin-right: 5%; margin-top: 5%;">
     <table class="w-full text-sm text-left rtl:text-right text-body">
         <thead class="text-sm text-body bg-neutral-secondary-medium border-b border-default-medium">
             <tr>
                 <th scope="col" class="px-6 py-3 font-medium">
-                    Customer Id
+                    Custromer Id
                 </th>
                 <th scope="col" class="px-6 py-3 font-medium">
                     Customer Name
@@ -17,31 +16,30 @@
                 <th scope="col" class="px-6 py-3 font-medium">
                     address
                 </th>
-                <th scope="col" class="px-6 py-3  font-medium">
-                    Action
+                <th scope="col" class="px-6 py-3 font-medium">
+                    <span class="sr-only">Edit</span>
                 </th>
             </tr>
         </thead>
         <tbody>
             <tr *ngFor="let customer of customerList" class="bg-neutral-primary-soft border-b border-default hover:bg-neutral-secondary-medium">
-
                 <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
-                    {{customer.id}}
+                    {{ customer.id }}
                 </th>
                 <td class="px-6 py-4">
-                    {{customer.name}}
+                    {{ customer.name }}
                 </td>
                 <td class="px-6 py-4">
-                    {{customer.age}}
+                    {{ customer.age }}
                 </td>
                 <td class="px-6 py-4">
-                    {{customer.address}}
+                    {{ customer.address }}
                 </td>
-                <td class="flex items-center px-6 py-4">
+                <td class="px-6 py-4 text-right">
                     <a href="#" class="font-medium text-fg-brand hover:underline">Edit</a>
-                    <a href="#" class="font-medium text-danger hover:underline ms-3">Remove</a>
                 </td>
             </tr>
         </tbody>
     </table>
+    <input type="button" value="reload table" (click)="loadCustomer()" class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none" style="margin-left: 45%; margin-top: 3%; margin-bottom: 3%;">
 </div>
