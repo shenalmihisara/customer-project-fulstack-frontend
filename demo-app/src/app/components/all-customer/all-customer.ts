@@ -1,9 +1,10 @@
 import { NgForOf } from '@angular/common';
 import { HttpClient } from '@angular/common/http';
 import { Component, OnInit } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [NgForOf],
+  imports: [NgForOf, RouterLink],
   selector: 'app-all-customer',
   styleUrl: './all-customer.css',
   templateUrl: './all-customer.html',

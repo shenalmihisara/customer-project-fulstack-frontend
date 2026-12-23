@@ -8,7 +8,12 @@
             <h6>name : {{customer.name}}</h6>
             <h6>age : {{customer.age}}</h6>
             <h6>address : {{customer.address}}</h6>
-            <button type="button" (click)="updateCustomer()"
+
+            <header style="margin-top: 4%; margin-bottom: 2%; background-color: aquamarine; font-size: medium; font-weight: bold;">update customer details</header>
+            <input type="text" [(ngModel)]="customer.name" placeholder="Name" class="text-body bg-neutral-primary-soft box-border border border-default hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
+            <input type="text" [(ngModel)]="customer.age" placeholder="Age" class="text-body bg-neutral-primary-soft box-border border border-default hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
+            <input type="text" [(ngModel)]="customer.address" placeholder="Address" class="text-body bg-neutral-primary-soft box-border border border-default hover:bg-neutral-secondary-medium focus:ring-4 focus:ring-neutral-tertiary shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
+            <button type="button" (click)="updateCustomer(customer)"
                 class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none" style="margin-top: 3%;">Update Customer</button>
         </div>
     </div>
