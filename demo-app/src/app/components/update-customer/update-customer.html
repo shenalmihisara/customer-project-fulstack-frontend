@@ -1,0 +1,15 @@
+<input type="button" value="load customers" (click)="loadCustomer()"
+    class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none"
+    style="margin-left: 90%; margin-top: 3%;">
+<div class="ml-64 mt-8 px-8">
+    <div class="grid grid-cols-3 md:grid-cols-3 gap-6">
+        <div *ngFor="let customer of customerList" class="bg-neutral-primary-soft max-w-sm p-6 border border-default rounded-base shadow-xs">
+            <h6>id : {{customer.id}}</h6>
+            <h6>name : {{customer.name}}</h6>
+            <h6>age : {{customer.age}}</h6>
+            <h6>address : {{customer.address}}</h6>
+            <button type="button" (click)="updateCustomer()"
+                class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none" style="margin-top: 3%;">Update Customer</button>
+        </div>
+    </div>
+</div>
